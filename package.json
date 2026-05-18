@@ -3,12 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --webpack --disable-source-maps",
-    "dev:turbo": "next dev --turbopack",
+    "dev": "node init && next dev --webpack --disable-source-maps",
+    "dev:turbo": "node init && next dev --turbopack",
     "clean": "rm -rf .next",
-    "build": "next build",
+    "build": "node init && next build",
     "postbuild": "next-sitemap",
-    "start": "next start",
+    "start": "node init && next start",
     "lint": "eslint"
   },
   "dependencies": {
