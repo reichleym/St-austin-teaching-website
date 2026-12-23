@@ -91,7 +91,12 @@ export function LanguageProvider({ children }: LanguageProviderProps) {
     }
 
     setLangState(newLang);
-    router.refresh();
+
+    if (typeof window !== 'undefined') {
+      window.location.reload();
+    } else {
+      router.refresh();
+    }
   }, [router]);
 
   useEffect(() => {
